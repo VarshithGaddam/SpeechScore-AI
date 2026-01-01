@@ -1,0 +1,8 @@
+Flask==3.0.0
+Flask-CORS==4.0.0
+librosa==0.10.1
+numpy==1.26.4
+soundfile==0.12.1
+praat-parselmouth==0.4.3
+scipy==1.11.4
+setuptools>=65.0.0
